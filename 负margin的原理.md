@@ -10,6 +10,7 @@
 
 ![](F:\coffee1\coffee\imgjt\图片2.png)
 
+```
 ````html````
 ````<body>````
 ````<div class="box">````
@@ -29,6 +30,7 @@
         ````margin-right:-100px;````
         ````margin-left:-100px;````
     ````}</style>````
+```
 注意：作用实现的前提：该元素没有设置width属性,当然，width：auto是可以的；
 对该元素设置了margin-right：-100px；margin-left：100px；由图可知，它宽度的确变长了200px；
 
@@ -40,6 +42,7 @@
 
 ![](F:\coffee1\coffee\imgjt\图片4.png)
 
+```
 ````html````
 ````<body><div class="container">````
     ````<div>1</div>````
@@ -56,6 +59,8 @@
     ````.container div:nth-of-type(1){background-color:pink;}````
     ````.container div:nth-of-type(2){background-color:blue;}````
     ````.container div:nth-of-type(3){background-color:orange;}</style>````
+
+```
 由图可知，给每个div设置margin-right：-50px后，后面的元素盖在了前面的元素上。
 将container的宽度设置为250，即：使宽度不够，3号方块掉下来
 
@@ -86,7 +91,7 @@
 
 ![](F:\coffee1\coffee\imgjt\图片10.png)
 
-
+```
 ````html````
 ````<body><div class="container">````
 ````<ul>````
@@ -130,7 +135,7 @@
         ````margin-right:20px;````
         ````margin-bottom:10px;````
     ````}</style>````
-
+```
 原理：给ul设置margin-right：-20px；增大ul的宽度。注意：需要给父元素（container）overflow：hidden；
 
 ### 水平垂直居中
@@ -138,7 +143,7 @@
 效果：
 
 ![](F:\coffee1\coffee\imgjt\图片7.png)
-
+```
 ````html````
 ````<body><div></div></body>````
 ````css````
@@ -151,13 +156,14 @@
         ````margin-left:-100px;````
         ````margin-top:-100px;````
     ````}</style>````
-
+```
 去除列表最后一个li的border-bottom
 
 加上负margin后：
 
 ![](F:\coffee1\coffee\imgjt\图片8.png)
 
+```
 ````html````
 ````<ul>````
     ````<li>1</li>````
@@ -191,7 +197,7 @@
         ````border-bottom:1px solid #000;````
         ````margin-bottom:-1px;````
     ````}</style>````
-
+```
 注意：需要给ul设置overflow：hidden；
 原理同上，即，给每个li设置margin-bottom：-1px；
 
@@ -201,6 +207,7 @@
 
 ![](F:\coffee1\coffee\imgjt\图片11.png)
 
+```
 ````html````
 ````<body>````
 ````<div class="wrap">````
@@ -249,3 +256,4 @@
         ````color:#fff;````
         ````text-align:center;````
     ````}</style>````
+```
